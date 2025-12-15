@@ -1,0 +1,28 @@
+<manifest package="com.example.project3371" xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Project3371">
+
+        <activity android:name=".ui.ParentReportActivity" />
+        <activity android:name=".ui.ParentDashboardActivity" />
+        <activity android:name=".ui.KidDashboardActivity" />
+        <activity android:name=".ui.LevelSelectActivity" />
+        <activity android:name=".ui.GameHostActivity" />
+        <activity android:name=".ui.RegisterActivity" />
+        <activity android:name=".ui.LoginActivity" />
+
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
